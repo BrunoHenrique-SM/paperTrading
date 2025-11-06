@@ -1,0 +1,2 @@
+api_key ="k73ZpzxOzzp8sPw9bwdMPvFTc2JvjCqXqmXPBtYZAlMJILwTvAkpucAUievZ2ZA1"
+api_secret = "M6uc0dm9u4zAuzKJQM4QhrFLKUCA0sM0TFYi8O4POcLlhZY7xEE4cO3e0DGPKxLO"
